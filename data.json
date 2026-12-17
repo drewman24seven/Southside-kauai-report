@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T18:17:32.721272+00:00",
+  "last_updated": "2026-12-17T22:24:10.373062+00:00",
   "cdip_health": "Laggard",
   "islands": {
     "kauai": {
@@ -8,76 +8,76 @@
         "south": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 15.0,
-            "speed_knots": 13.0,
-            "direction_deg": 100,
+            "speed_mph": 12.7,
+            "speed_knots": 11.0,
+            "direction_deg": 90,
             "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/86,169)"
           },
           "extra_winds": {
             "poipu": {
-              "speed_mph": 15.0,
-              "speed_knots": 13.0,
-              "direction_deg": 110,
-              "direction_compass": "ESE",
+              "speed_mph": 11.5,
+              "speed_knots": 10.0,
+              "direction_deg": 80,
+              "direction_compass": "E",
               "source": "NWS gridded forecast (HFO/86,170)"
             },
             "port_allen": {
-              "speed_mph": 13.8,
-              "speed_knots": 12.0,
-              "direction_deg": 110,
-              "direction_compass": "ESE",
+              "speed_mph": 10.4,
+              "speed_knots": 9.0,
+              "direction_deg": 80,
+              "direction_compass": "E",
               "source": "NWS gridded forecast (HFO/82,171)"
             }
           },
           "metar_wind": null,
           "swell": {
             "current_south_shore_estimate": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T21:30:00",
               "wvht_m": 1.6,
-              "dpd_s": 14.3,
+              "dpd_s": 12.5,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 1.3,
-                "period_s": 14.3,
+                "height_m": 1.2,
+                "period_s": 12.5,
                 "direction_deg": 315,
-                "height_ft": 4.3,
+                "height_ft": 3.9,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 0.9,
-                "period_s": 9.1,
+                "height_m": 1.0,
+                "period_s": 9.5,
                 "direction_deg": 202.5,
-                "height_ft": 3.0,
+                "height_ft": 3.3,
                 "compass": "SSW"
               },
               "wvht_ft": 5.2,
               "mwd_compass": "NW",
-              "lag_hours": -3.52,
-              "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:30:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "lag_hours": -4.03,
+              "lag_confidence": "medium",
+              "source_obs_time_utc": "2026-12-17T21:30:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "poor -- series didn't cover the needed lookback window"
             },
             "verification_estimate": null,
             "agreement": null,
             "latest_barbers_point_reading": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T21:30:00",
               "wvht_m": 1.6,
-              "dpd_s": 14.3,
+              "dpd_s": 12.5,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 1.3,
-                "period_s": 14.3,
+                "height_m": 1.2,
+                "period_s": 12.5,
                 "direction_deg": 315,
-                "height_ft": 4.3,
+                "height_ft": 3.9,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 0.9,
-                "period_s": 9.1,
+                "height_m": 1.0,
+                "period_s": 9.5,
                 "direction_deg": 202.5,
-                "height_ft": 3.0,
+                "height_ft": 3.3,
                 "compass": "SSW"
               },
               "wvht_ft": 5.2,
@@ -3947,38 +3947,38 @@
         "napali": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 15.0,
-            "speed_knots": 13.0,
-            "direction_deg": 90,
+            "speed_mph": 12.7,
+            "speed_knots": 11.0,
+            "direction_deg": 80,
             "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/75,187)"
           },
           "extra_winds": {
             "napali_coast": {
-              "speed_mph": 6.9,
-              "speed_knots": 6.0,
-              "direction_deg": 70,
+              "speed_mph": 9.2,
+              "speed_knots": 8.0,
+              "direction_deg": 60,
               "direction_compass": "ENE",
               "source": "NWS gridded forecast (HFO/78,184)"
             },
             "port_allen": {
-              "speed_mph": 13.8,
-              "speed_knots": 12.0,
-              "direction_deg": 110,
-              "direction_compass": "ESE",
+              "speed_mph": 10.4,
+              "speed_knots": 9.0,
+              "direction_deg": 80,
+              "direction_compass": "E",
               "source": "NWS gridded forecast (HFO/82,171)"
             }
           },
           "metar_wind": {
             "station": "PHBK",
-            "speed_knots": 8.0,
-            "speed_mph": 9.2,
-            "direction_deg": 120.0,
-            "direction_compass": "ESE",
+            "speed_knots": 7.0,
+            "speed_mph": 8.1,
+            "direction_deg": 150.0,
+            "direction_compass": "SSE",
             "gust_knots": null,
             "gust_mph": null,
-            "raw_metar": "METAR PHBK 171751Z AUTO 12008KT 10SM SCT043 OVC050 23/16 A3012 RMK AO2 SLP202 T02280161 10228 20211 53013",
-            "obs_time_utc": 1797529860,
+            "raw_metar": "METAR PHBK 172151Z AUTO 15007KT 10SM OVC033 23/18 A3012 RMK AO2 SLP202 T02330183",
+            "obs_time_utc": 1797544260,
             "source": "METAR ASOS PHBK"
           },
           "swell": {
@@ -3992,34 +3992,34 @@
               "lag_hours": -0.44,
               "lag_confidence": "low",
               "source_obs_time_utc": "2026-07-26T00:26:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "poor -- series didn't cover the needed lookback window"
             },
             "verification_estimate": {
-              "obs_time_utc": "2026-12-17T17:26:00",
+              "obs_time_utc": "2026-12-17T21:26:00",
               "wvht_m": 2.7,
-              "dpd_s": 15.4,
+              "dpd_s": 14.3,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 2.4,
-                "period_s": 15.4,
+                "height_m": 2.3,
+                "period_s": 14.3,
                 "direction_deg": 315,
-                "height_ft": 7.9,
+                "height_ft": 7.5,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 1.3,
-                "period_s": 9.1,
-                "direction_deg": 0,
-                "height_ft": 4.3,
-                "compass": "N"
+                "height_m": 1.4,
+                "period_s": 9.9,
+                "direction_deg": 337.5,
+                "height_ft": 4.6,
+                "compass": "NNW"
               },
               "wvht_ft": 8.9,
               "mwd_compass": "NW",
-              "lag_hours": 0.7,
+              "lag_hours": 0.75,
               "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:26:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "source_obs_time_utc": "2026-12-17T21:26:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "agreement": {
@@ -7899,23 +7899,23 @@
         "niihau": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 8.1,
-            "speed_knots": 7.0,
-            "direction_deg": 120,
-            "direction_compass": "ESE",
+            "speed_mph": 9.2,
+            "speed_knots": 8.0,
+            "direction_deg": 80,
+            "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/56,171)"
           },
           "extra_winds": {},
           "metar_wind": {
             "station": "PHBK",
-            "speed_knots": 8.0,
-            "speed_mph": 9.2,
-            "direction_deg": 120.0,
-            "direction_compass": "ESE",
+            "speed_knots": 7.0,
+            "speed_mph": 8.1,
+            "direction_deg": 150.0,
+            "direction_compass": "SSE",
             "gust_knots": null,
             "gust_mph": null,
-            "raw_metar": "METAR PHBK 171751Z AUTO 12008KT 10SM SCT043 OVC050 23/16 A3012 RMK AO2 SLP202 T02280161 10228 20211 53013",
-            "obs_time_utc": 1797529860,
+            "raw_metar": "METAR PHBK 172151Z AUTO 15007KT 10SM OVC033 23/18 A3012 RMK AO2 SLP202 T02330183",
+            "obs_time_utc": 1797544260,
             "source": "METAR ASOS PHBK"
           },
           "swell": {
@@ -7929,34 +7929,34 @@
               "lag_hours": -0.0,
               "lag_confidence": "low",
               "source_obs_time_utc": "2026-07-26T00:26:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "poor -- series didn't cover the needed lookback window"
             },
             "verification_estimate": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T21:30:00",
               "wvht_m": 1.6,
-              "dpd_s": 14.3,
+              "dpd_s": 12.5,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 1.3,
-                "period_s": 14.3,
+                "height_m": 1.2,
+                "period_s": 12.5,
                 "direction_deg": 315,
-                "height_ft": 4.3,
+                "height_ft": 3.9,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 0.9,
-                "period_s": 9.1,
+                "height_m": 1.0,
+                "period_s": 9.5,
                 "direction_deg": 202.5,
-                "height_ft": 3.0,
+                "height_ft": 3.3,
                 "compass": "SSW"
               },
               "wvht_ft": 5.2,
               "mwd_compass": "NW",
               "lag_hours": 0.0,
-              "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:30:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "lag_confidence": "medium",
+              "source_obs_time_utc": "2026-12-17T21:30:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "agreement": {
@@ -9915,42 +9915,42 @@
         "south": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 21.9,
-            "speed_knots": 19.0,
+            "speed_mph": 15.0,
+            "speed_knots": 13.0,
             "direction_deg": 90,
             "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/155,142)"
           },
           "extra_winds": {
             "honolulu": {
-              "speed_mph": 16.1,
-              "speed_knots": 14.0,
-              "direction_deg": 90,
-              "direction_compass": "E",
+              "speed_mph": 15.0,
+              "speed_knots": 13.0,
+              "direction_deg": 70,
+              "direction_compass": "ENE",
               "source": "NWS gridded forecast (HFO/155,143)"
             }
           },
           "metar_wind": {
             "station": "PHNL",
-            "speed_knots": 4.0,
-            "speed_mph": 4.6,
-            "direction_deg": 90.0,
+            "speed_knots": 8.0,
+            "speed_mph": 9.2,
+            "direction_deg": 80.0,
             "direction_compass": "E",
             "gust_knots": null,
             "gust_mph": null,
-            "raw_metar": "METAR PHNL 171753Z 09004KT 10SM FEW025 SCT035 BKN055 23/18 A3014 RMK AO2 SLP205 60000 T02280178 10239 20217 53015 $",
-            "obs_time_utc": 1797529980,
+            "raw_metar": "METAR PHNL 172153Z 08008KT 030V090 10SM FEW023 SCT039 BKN060 26/18 A3012 RMK AO2 RAE2059 SLP199 SHRA N P0000 T02560183 $",
+            "obs_time_utc": 1797544380,
             "source": "METAR ASOS PHNL"
           },
           "swell": {
             "current_south_shore_estimate": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T22:00:00",
               "wvht_m": 1.1,
-              "dpd_s": 14.3,
+              "dpd_s": 13.3,
               "mwd_deg": 157.5,
               "primary_swell": {
                 "height_m": 0.3,
-                "period_s": 14.3,
+                "period_s": 13.3,
                 "direction_deg": 157.5,
                 "height_ft": 1.0,
                 "compass": "SSE"
@@ -9958,43 +9958,43 @@
               "wind_wave": {
                 "height_m": 1.0,
                 "period_s": 7.1,
-                "direction_deg": 135,
+                "direction_deg": 157.5,
                 "height_ft": 3.3,
-                "compass": "SE"
+                "compass": "SSE"
               },
               "wvht_ft": 3.6,
               "mwd_compass": "SSE",
-              "lag_hours": -0.15,
-              "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:30:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "lag_hours": -0.16,
+              "lag_confidence": "medium",
+              "source_obs_time_utc": "2026-12-17T22:00:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "verification_estimate": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T21:30:00",
               "wvht_m": 1.6,
-              "dpd_s": 14.3,
+              "dpd_s": 12.5,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 1.3,
-                "period_s": 14.3,
+                "height_m": 1.2,
+                "period_s": 12.5,
                 "direction_deg": 315,
-                "height_ft": 4.3,
+                "height_ft": 3.9,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 0.9,
-                "period_s": 9.1,
+                "height_m": 1.0,
+                "period_s": 9.5,
                 "direction_deg": 202.5,
-                "height_ft": 3.0,
+                "height_ft": 3.3,
                 "compass": "SSW"
               },
               "wvht_ft": 5.2,
               "mwd_compass": "NW",
-              "lag_hours": 0.23,
-              "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:30:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "lag_hours": 0.27,
+              "lag_confidence": "medium",
+              "source_obs_time_utc": "2026-12-17T21:30:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "agreement": {
@@ -10003,13 +10003,13 @@
               "confirmed": false
             },
             "latest_barbers_point_reading": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T22:00:00",
               "wvht_m": 1.1,
-              "dpd_s": 14.3,
+              "dpd_s": 13.3,
               "mwd_deg": 157.5,
               "primary_swell": {
                 "height_m": 0.3,
-                "period_s": 14.3,
+                "period_s": 13.3,
                 "direction_deg": 157.5,
                 "height_ft": 1.0,
                 "compass": "SSE"
@@ -10017,9 +10017,9 @@
               "wind_wave": {
                 "height_m": 1.0,
                 "period_s": 7.1,
-                "direction_deg": 135,
+                "direction_deg": 157.5,
                 "height_ft": 3.3,
-                "compass": "SE"
+                "compass": "SSE"
               },
               "wvht_ft": 3.6,
               "mwd_compass": "SSE"
@@ -11962,17 +11962,17 @@
         "north": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 17.3,
-            "speed_knots": 15.0,
-            "direction_deg": 100,
+            "speed_mph": 20.7,
+            "speed_knots": 18.0,
+            "direction_deg": 90,
             "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/144,161)"
           },
           "extra_winds": {
             "haleiwa": {
-              "speed_mph": 9.2,
-              "speed_knots": 8.0,
-              "direction_deg": 100,
+              "speed_mph": 12.7,
+              "speed_knots": 11.0,
+              "direction_deg": 90,
               "direction_compass": "E",
               "source": "NWS gridded forecast (HFO/144,158)"
             }
@@ -11980,84 +11980,84 @@
           "metar_wind": null,
           "swell": {
             "current_south_shore_estimate": {
-              "obs_time_utc": "2026-12-17T07:40:00",
-              "wvht_m": 3.9,
+              "obs_time_utc": "2026-12-17T11:40:00",
+              "wvht_m": 3.2,
               "dpd_s": 13.8,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 3.7,
+                "height_m": 3.2,
                 "period_s": 13.8,
                 "direction_deg": 315,
-                "height_ft": 12.1,
+                "height_ft": 10.5,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 1.0,
-                "period_s": 5.6,
-                "direction_deg": 90,
-                "height_ft": 3.3,
-                "compass": "E"
+                "height_m": 0.6,
+                "period_s": 4.0,
+                "direction_deg": 112.5,
+                "height_ft": 2.0,
+                "compass": "ESE"
               },
-              "wvht_ft": 12.8,
+              "wvht_ft": 10.5,
               "mwd_compass": "NW",
               "lag_hours": 13.17,
               "lag_confidence": "medium",
-              "source_obs_time_utc": "2026-12-17T07:40:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "source_obs_time_utc": "2026-12-17T11:40:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "poor -- series didn't cover the needed lookback window"
             },
             "verification_estimate": {
-              "obs_time_utc": "2026-12-17T07:26:00",
-              "wvht_m": 4.1,
-              "dpd_s": 15.4,
+              "obs_time_utc": "2026-12-17T09:56:00",
+              "wvht_m": 3.9,
+              "dpd_s": 14.3,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 3.8,
-                "period_s": 15.4,
+                "height_m": 3.5,
+                "period_s": 14.3,
                 "direction_deg": 315,
-                "height_ft": 12.5,
+                "height_ft": 11.5,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 1.5,
+                "height_m": 1.6,
                 "period_s": 9.1,
                 "direction_deg": 22.5,
-                "height_ft": 4.9,
+                "height_ft": 5.2,
                 "compass": "NNE"
               },
-              "wvht_ft": 13.5,
+              "wvht_ft": 12.8,
               "mwd_compass": "NW",
-              "lag_hours": 11.8,
+              "lag_hours": 12.71,
               "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T07:26:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "source_obs_time_utc": "2026-12-17T09:56:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "agreement": {
               "direction_diff_deg": 0,
-              "height_diff_ft": 0.7,
-              "confirmed": true
+              "height_diff_ft": 2.3,
+              "confirmed": false
             },
             "latest_barbers_point_reading": {
-              "obs_time_utc": "2026-12-17T17:40:00",
-              "wvht_m": 2.7,
-              "dpd_s": 12.9,
+              "obs_time_utc": "2026-12-17T21:40:00",
+              "wvht_m": 3.0,
+              "dpd_s": 12.1,
               "mwd_deg": 337.5,
               "primary_swell": {
-                "height_m": 2.6,
-                "period_s": 12.9,
+                "height_m": 2.8,
+                "period_s": 12.1,
                 "direction_deg": 337.5,
-                "height_ft": 8.5,
+                "height_ft": 9.2,
                 "compass": "NNW"
               },
               "wind_wave": {
-                "height_m": 0.8,
-                "period_s": 4.5,
+                "height_m": 0.9,
+                "period_s": 5.3,
                 "direction_deg": 112.5,
-                "height_ft": 2.6,
+                "height_ft": 3.0,
                 "compass": "ESE"
               },
-              "wvht_ft": 8.9,
+              "wvht_ft": 9.8,
               "mwd_compass": "NNW"
             },
             "trend_next_several_hours": "dropping",
@@ -14000,67 +14000,67 @@
           "model_wind": {
             "speed_mph": 12.7,
             "speed_knots": 11.0,
-            "direction_deg": 90,
-            "direction_compass": "E",
+            "direction_deg": 130,
+            "direction_compass": "SE",
             "source": "NWS gridded forecast (HFO/138,149)"
           },
           "extra_winds": {
             "waianae": {
-              "speed_mph": 9.2,
-              "speed_knots": 8.0,
-              "direction_deg": 90,
-              "direction_compass": "E",
+              "speed_mph": 12.7,
+              "speed_knots": 11.0,
+              "direction_deg": 130,
+              "direction_compass": "SE",
               "source": "NWS gridded forecast (HFO/140,149)"
             }
           },
           "metar_wind": {
             "station": "PHNL",
-            "speed_knots": 4.0,
-            "speed_mph": 4.6,
-            "direction_deg": 90.0,
+            "speed_knots": 8.0,
+            "speed_mph": 9.2,
+            "direction_deg": 80.0,
             "direction_compass": "E",
             "gust_knots": null,
             "gust_mph": null,
-            "raw_metar": "METAR PHNL 171753Z 09004KT 10SM FEW025 SCT035 BKN055 23/18 A3014 RMK AO2 SLP205 60000 T02280178 10239 20217 53015 $",
-            "obs_time_utc": 1797529980,
+            "raw_metar": "METAR PHNL 172153Z 08008KT 030V090 10SM FEW023 SCT039 BKN060 26/18 A3012 RMK AO2 RAE2059 SLP199 SHRA N P0000 T02560183 $",
+            "obs_time_utc": 1797544380,
             "source": "METAR ASOS PHNL"
           },
           "swell": {
             "current_south_shore_estimate": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T21:30:00",
               "wvht_m": 1.6,
-              "dpd_s": 14.3,
+              "dpd_s": 12.5,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 1.3,
-                "period_s": 14.3,
+                "height_m": 1.2,
+                "period_s": 12.5,
                 "direction_deg": 315,
-                "height_ft": 4.3,
+                "height_ft": 3.9,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 0.9,
-                "period_s": 9.1,
+                "height_m": 1.0,
+                "period_s": 9.5,
                 "direction_deg": 202.5,
-                "height_ft": 3.0,
+                "height_ft": 3.3,
                 "compass": "SSW"
               },
               "wvht_ft": 5.2,
               "mwd_compass": "NW",
-              "lag_hours": -0.24,
-              "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:30:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "lag_hours": -0.28,
+              "lag_confidence": "medium",
+              "source_obs_time_utc": "2026-12-17T21:30:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "verification_estimate": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T22:00:00",
               "wvht_m": 1.1,
-              "dpd_s": 14.3,
+              "dpd_s": 13.3,
               "mwd_deg": 157.5,
               "primary_swell": {
                 "height_m": 0.3,
-                "period_s": 14.3,
+                "period_s": 13.3,
                 "direction_deg": 157.5,
                 "height_ft": 1.0,
                 "compass": "SSE"
@@ -14068,16 +14068,16 @@
               "wind_wave": {
                 "height_m": 1.0,
                 "period_s": 7.1,
-                "direction_deg": 135,
+                "direction_deg": 157.5,
                 "height_ft": 3.3,
-                "compass": "SE"
+                "compass": "SSE"
               },
               "wvht_ft": 3.6,
               "mwd_compass": "SSE",
-              "lag_hours": 0.25,
-              "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:30:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "lag_hours": 0.27,
+              "lag_confidence": "medium",
+              "source_obs_time_utc": "2026-12-17T22:00:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "agreement": {
@@ -14086,22 +14086,22 @@
               "confirmed": false
             },
             "latest_barbers_point_reading": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T21:30:00",
               "wvht_m": 1.6,
-              "dpd_s": 14.3,
+              "dpd_s": 12.5,
               "mwd_deg": 315,
               "primary_swell": {
-                "height_m": 1.3,
-                "period_s": 14.3,
+                "height_m": 1.2,
+                "period_s": 12.5,
                 "direction_deg": 315,
-                "height_ft": 4.3,
+                "height_ft": 3.9,
                 "compass": "NW"
               },
               "wind_wave": {
-                "height_m": 0.9,
-                "period_s": 9.1,
+                "height_m": 1.0,
+                "period_s": 9.5,
                 "direction_deg": 202.5,
-                "height_ft": 3.0,
+                "height_ft": 3.3,
                 "compass": "SSW"
               },
               "wvht_ft": 5.2,
@@ -16045,16 +16045,16 @@
         "windward": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 24.2,
-            "speed_knots": 21.0,
-            "direction_deg": 100,
+            "speed_mph": 20.7,
+            "speed_knots": 18.0,
+            "direction_deg": 90,
             "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/158,153)"
           },
           "extra_winds": {
             "kailua": {
-              "speed_mph": 15.0,
-              "speed_knots": 13.0,
+              "speed_mph": 17.3,
+              "speed_knots": 15.0,
               "direction_deg": 90,
               "direction_compass": "E",
               "source": "NWS gridded forecast (HFO/156,150)"
@@ -16062,52 +16062,52 @@
           },
           "metar_wind": {
             "station": "PHNG",
-            "speed_knots": 6.0,
-            "speed_mph": 6.9,
-            "direction_deg": 90.0,
-            "direction_compass": "E",
+            "speed_knots": 11.0,
+            "speed_mph": 12.7,
+            "direction_deg": 60.0,
+            "direction_compass": "ENE",
             "gust_knots": 18.0,
             "gust_mph": 20.7,
-            "raw_metar": "METAR PHNG 171757Z 09006G18KT 7SM BKN024 22/18 A3012 RMK AO2 RAB37E54 SLP195 6//// T02220178 10239 20211 53017 PNO",
-            "obs_time_utc": 1797530220,
+            "raw_metar": "METAR PHNG 172157Z 06011G18KT 7SM BKN025 25/20 A3010 RMK AO2 SLP188 VCSH T02500200 PNO",
+            "obs_time_utc": 1797544620,
             "source": "METAR ASOS PHNG"
           },
           "swell": {
             "current_south_shore_estimate": {
-              "obs_time_utc": "2026-12-17T17:56:00",
+              "obs_time_utc": "2026-12-17T21:56:00",
               "wvht_m": 2.6,
-              "dpd_s": 12.5,
-              "mwd_deg": 0,
+              "dpd_s": 10.5,
+              "mwd_deg": 45,
               "primary_swell": {
-                "height_m": 1.1,
-                "period_s": 12.5,
-                "direction_deg": 0,
-                "height_ft": 3.6,
-                "compass": "N"
+                "height_m": 1.3,
+                "period_s": 10.5,
+                "direction_deg": 45,
+                "height_ft": 4.3,
+                "compass": "NE"
               },
               "wind_wave": {
-                "height_m": 2.4,
-                "period_s": 9.1,
-                "direction_deg": 67.5,
-                "height_ft": 7.9,
-                "compass": "ENE"
+                "height_m": 2.3,
+                "period_s": 9.9,
+                "direction_deg": 45,
+                "height_ft": 7.5,
+                "compass": "NE"
               },
               "wvht_ft": 8.5,
-              "mwd_compass": "N",
-              "lag_hours": -0.07,
-              "lag_confidence": "medium",
-              "source_obs_time_utc": "2026-12-17T17:56:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "mwd_compass": "NE",
+              "lag_hours": 0.26,
+              "lag_confidence": "low",
+              "source_obs_time_utc": "2026-12-17T21:56:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "verification_estimate": {
-              "obs_time_utc": "2026-12-17T17:30:00",
+              "obs_time_utc": "2026-12-17T22:00:00",
               "wvht_m": 1.1,
-              "dpd_s": 14.3,
+              "dpd_s": 13.3,
               "mwd_deg": 157.5,
               "primary_swell": {
                 "height_m": 0.3,
-                "period_s": 14.3,
+                "period_s": 13.3,
                 "direction_deg": 157.5,
                 "height_ft": 1.0,
                 "compass": "SSE"
@@ -16115,44 +16115,44 @@
               "wind_wave": {
                 "height_m": 1.0,
                 "period_s": 7.1,
-                "direction_deg": 135,
+                "direction_deg": 157.5,
                 "height_ft": 3.3,
-                "compass": "SE"
+                "compass": "SSE"
               },
               "wvht_ft": 3.6,
               "mwd_compass": "SSE",
-              "lag_hours": 0.18,
-              "lag_confidence": "high",
-              "source_obs_time_utc": "2026-12-17T17:30:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "lag_hours": 0.2,
+              "lag_confidence": "medium",
+              "source_obs_time_utc": "2026-12-17T22:00:00",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "good"
             },
             "agreement": {
-              "direction_diff_deg": 158.0,
+              "direction_diff_deg": 112.0,
               "height_diff_ft": 4.9,
               "confirmed": false
             },
             "latest_barbers_point_reading": {
-              "obs_time_utc": "2026-12-17T17:56:00",
+              "obs_time_utc": "2026-12-17T21:56:00",
               "wvht_m": 2.6,
-              "dpd_s": 12.5,
-              "mwd_deg": 0,
+              "dpd_s": 10.5,
+              "mwd_deg": 45,
               "primary_swell": {
-                "height_m": 1.1,
-                "period_s": 12.5,
-                "direction_deg": 0,
-                "height_ft": 3.6,
-                "compass": "N"
+                "height_m": 1.3,
+                "period_s": 10.5,
+                "direction_deg": 45,
+                "height_ft": 4.3,
+                "compass": "NE"
               },
               "wind_wave": {
-                "height_m": 2.4,
-                "period_s": 9.1,
-                "direction_deg": 67.5,
-                "height_ft": 7.9,
-                "compass": "ENE"
+                "height_m": 2.3,
+                "period_s": 9.9,
+                "direction_deg": 45,
+                "height_ft": 7.5,
+                "compass": "NE"
               },
               "wvht_ft": 8.5,
-              "mwd_compass": "N"
+              "mwd_compass": "NE"
             },
             "trend_next_several_hours": "holding steady",
             "tide_surge": {
@@ -18097,18 +18097,18 @@
         "leeward": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 4.6,
-            "speed_knots": 4.0,
-            "direction_deg": 240,
-            "direction_compass": "WSW",
+            "speed_mph": 3.5,
+            "speed_knots": 3.0,
+            "direction_deg": 70,
+            "direction_compass": "ENE",
             "source": "NWS gridded forecast (HFO/197,120)"
           },
           "extra_winds": {
             "lahaina": {
-              "speed_mph": 2.3,
-              "speed_knots": 2.0,
-              "direction_deg": 290,
-              "direction_compass": "WNW",
+              "speed_mph": 1.2,
+              "speed_knots": 1.0,
+              "direction_deg": 50,
+              "direction_compass": "NE",
               "source": "NWS gridded forecast (HFO/198,122)"
             }
           },
@@ -25826,29 +25826,29 @@
           "model_wind": {
             "speed_mph": 27.6,
             "speed_knots": 24.0,
-            "direction_deg": 100,
+            "direction_deg": 90,
             "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/214,130)"
           },
           "extra_winds": {
             "kahului": {
-              "speed_mph": 11.5,
-              "speed_knots": 10.0,
-              "direction_deg": 70,
-              "direction_compass": "ENE",
+              "speed_mph": 12.7,
+              "speed_knots": 11.0,
+              "direction_deg": 90,
+              "direction_compass": "E",
               "source": "NWS gridded forecast (HFO/212,126)"
             }
           },
           "metar_wind": {
             "station": "PHOG",
-            "speed_knots": 0.0,
-            "speed_mph": 0.0,
-            "direction_deg": null,
-            "direction_compass": "VAR",
-            "gust_knots": null,
-            "gust_mph": null,
-            "raw_metar": "METAR PHOG 171754Z 00000KT 10SM SCT035 19/14 A3011 RMK AO2 SLP202 T01890144 10222 20167 51015 $",
-            "obs_time_utc": 1797530040,
+            "speed_knots": 17.0,
+            "speed_mph": 19.6,
+            "direction_deg": 70.0,
+            "direction_compass": "ENE",
+            "gust_knots": 28.0,
+            "gust_mph": 32.2,
+            "raw_metar": "METAR PHOG 172154Z 07017G28KT 10SM FEW018 SCT048 26/18 A3006 RMK AO2 PK WND 06028/2129 RAB37E46 SLP185 P0000 T02610183 $",
+            "obs_time_utc": 1797544440,
             "source": "METAR ASOS PHOG"
           },
           "swell": null,
@@ -27789,31 +27789,31 @@
         "leeward": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 5.8,
-            "speed_knots": 5.0,
-            "direction_deg": 80,
-            "direction_compass": "E",
+            "speed_mph": 3.5,
+            "speed_knots": 3.0,
+            "direction_deg": 280,
+            "direction_compass": "W",
             "source": "NWS gridded forecast (HFO/229,70)"
           },
           "extra_winds": {
             "kailua_kona": {
-              "speed_mph": 12.7,
-              "speed_knots": 11.0,
-              "direction_deg": 80,
-              "direction_compass": "E",
+              "speed_mph": 2.3,
+              "speed_knots": 2.0,
+              "direction_deg": 270,
+              "direction_compass": "W",
               "source": "NWS gridded forecast (HFO/231,70)"
             }
           },
           "metar_wind": {
             "station": "PHKO",
-            "speed_knots": 3.0,
-            "speed_mph": 3.5,
-            "direction_deg": 50.0,
-            "direction_compass": "NE",
+            "speed_knots": 8.0,
+            "speed_mph": 9.2,
+            "direction_deg": 260.0,
+            "direction_compass": "W",
             "gust_knots": null,
             "gust_mph": null,
-            "raw_metar": "METAR PHKO 171753Z 05003KT 10SM BKN046 23/14 A3009 RMK AO2 SLP191 6//// T02280144 10233 20211 53015",
-            "obs_time_utc": 1797529980,
+            "raw_metar": "METAR PHKO 172153Z 26008KT 10SM CLR 27/18 A3006 RMK AO2 SLP182 T02670178",
+            "obs_time_utc": 1797544380,
             "source": "METAR ASOS PHKO"
           },
           "swell": null,
@@ -29749,18 +29749,18 @@
         "kawaihae": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 4.6,
-            "speed_knots": 4.0,
-            "direction_deg": 170,
-            "direction_compass": "S",
+            "speed_mph": 11.5,
+            "speed_knots": 10.0,
+            "direction_deg": 90,
+            "direction_compass": "E",
             "source": "NWS gridded forecast (HFO/238,91)"
           },
           "extra_winds": {
             "kawaihae": {
-              "speed_mph": 4.6,
-              "speed_knots": 4.0,
-              "direction_deg": 150,
-              "direction_compass": "SSE",
+              "speed_mph": 5.8,
+              "speed_knots": 5.0,
+              "direction_deg": 90,
+              "direction_compass": "E",
               "source": "NWS gridded forecast (HFO/239,88)"
             }
           },
@@ -31698,33 +31698,22 @@
         "windward": {
           "wind": null,
           "model_wind": {
-            "speed_mph": 4.6,
-            "speed_knots": 4.0,
-            "direction_deg": 230,
-            "direction_compass": "SW",
+            "speed_mph": 8.1,
+            "speed_knots": 7.0,
+            "direction_deg": 130,
+            "direction_compass": "SE",
             "source": "NWS gridded forecast (HFO/274,74)"
           },
           "extra_winds": {
             "hilo": {
-              "speed_mph": 8.1,
-              "speed_knots": 7.0,
-              "direction_deg": 220,
-              "direction_compass": "SW",
+              "speed_mph": 6.9,
+              "speed_knots": 6.0,
+              "direction_deg": 140,
+              "direction_compass": "SE",
               "source": "NWS gridded forecast (HFO/271,74)"
             }
           },
-          "metar_wind": {
-            "station": "PHTO",
-            "speed_knots": 7.0,
-            "speed_mph": 8.1,
-            "direction_deg": 250.0,
-            "direction_compass": "WSW",
-            "gust_knots": null,
-            "gust_mph": null,
-            "raw_metar": "METAR PHTO 171753Z 25007KT 10SM BKN055 21/17 A3016 RMK AO2 SLP211 60001 T02110172 10211 20183 53012",
-            "obs_time_utc": 1797529980,
-            "source": "METAR ASOS PHTO"
-          },
+          "metar_wind": null,
           "swell": {
             "current_south_shore_estimate": {
               "obs_time_utc": "2026-12-12T13:26:00",
@@ -31750,7 +31739,7 @@
               "lag_hours": 0.37,
               "lag_confidence": "low",
               "source_obs_time_utc": "2026-12-12T13:26:00",
-              "as_of_now_utc": "2026-12-17T18:17:21.130284",
+              "as_of_now_utc": "2026-12-17T22:24:02.005657",
               "lookback_match_quality": "poor -- series didn't cover the needed lookback window"
             },
             "verification_estimate": null,
@@ -33717,75 +33706,75 @@
   },
   "wind": null,
   "model_wind": {
-    "speed_mph": 15.0,
-    "speed_knots": 13.0,
-    "direction_deg": 100,
+    "speed_mph": 12.7,
+    "speed_knots": 11.0,
+    "direction_deg": 90,
     "direction_compass": "E",
     "source": "NWS gridded forecast (HFO/86,169)"
   },
   "extra_winds": {
     "poipu": {
-      "speed_mph": 15.0,
-      "speed_knots": 13.0,
-      "direction_deg": 110,
-      "direction_compass": "ESE",
+      "speed_mph": 11.5,
+      "speed_knots": 10.0,
+      "direction_deg": 80,
+      "direction_compass": "E",
       "source": "NWS gridded forecast (HFO/86,170)"
     },
     "port_allen": {
-      "speed_mph": 13.8,
-      "speed_knots": 12.0,
-      "direction_deg": 110,
-      "direction_compass": "ESE",
+      "speed_mph": 10.4,
+      "speed_knots": 9.0,
+      "direction_deg": 80,
+      "direction_compass": "E",
       "source": "NWS gridded forecast (HFO/82,171)"
     }
   },
   "swell": {
     "current_south_shore_estimate": {
-      "obs_time_utc": "2026-12-17T17:30:00",
+      "obs_time_utc": "2026-12-17T21:30:00",
       "wvht_m": 1.6,
-      "dpd_s": 14.3,
+      "dpd_s": 12.5,
       "mwd_deg": 315,
       "primary_swell": {
-        "height_m": 1.3,
-        "period_s": 14.3,
+        "height_m": 1.2,
+        "period_s": 12.5,
         "direction_deg": 315,
-        "height_ft": 4.3,
+        "height_ft": 3.9,
         "compass": "NW"
       },
       "wind_wave": {
-        "height_m": 0.9,
-        "period_s": 9.1,
+        "height_m": 1.0,
+        "period_s": 9.5,
         "direction_deg": 202.5,
-        "height_ft": 3.0,
+        "height_ft": 3.3,
         "compass": "SSW"
       },
       "wvht_ft": 5.2,
       "mwd_compass": "NW",
-      "lag_hours": -3.52,
-      "lag_confidence": "high",
-      "source_obs_time_utc": "2026-12-17T17:30:00",
-      "as_of_now_utc": "2026-12-17T18:17:21.130284",
+      "lag_hours": -4.03,
+      "lag_confidence": "medium",
+      "source_obs_time_utc": "2026-12-17T21:30:00",
+      "as_of_now_utc": "2026-12-17T22:24:02.005657",
       "lookback_match_quality": "poor -- series didn't cover the needed lookback window"
     },
     "verification_estimate": null,
     "agreement": null,
     "latest_barbers_point_reading": {
-      "obs_time_utc": "2026-12-17T17:30:00",
+      "obs_time_utc": "2026-12-17T21:30:00",
       "wvht_m": 1.6,
-      "dpd_s": 14.3,
+      "dpd_s": 12.5,
       "mwd_deg": 315,
       "primary_swell": {
-        "height_m": 1.3,
-        "period_s": 14.3,
+        "height_m": 1.2,
+        "period_s": 12.5,
         "direction_deg": 315,
-        "height_ft": 4.3,
+        "height_ft": 3.9,
         "compass": "NW"
       },
       "wind_wave": {
-        "height_m": 0.9,
-        "period_s": 9.1,
+        "height_m": 1.0,
+        "period_s": 9.5,
         "direction_deg": 202.5,
-        "height_ft": 3.0,
+        "height_ft": 3.3,
         "compass": "SSW"
       },
       "wvht_ft": 5.2,
@@ -41514,29 +41503,29 @@
   "forecast_text_110": "PHZ110-180215-\nKauai Northwest Waters-\n337 AM HST Thu Dec 17 2026\n\n...SMALL CRAFT ADVISORY IN EFFECT THROUGH EARLY FRIDAY MORNING...\n\n.TODAY...East winds 15 to 20 knots. Seas 8 to 11 feet. Wave\nDetail: North northwest 8 feet at 14 seconds and east 7 feet at\n8 seconds. Isolated showers this morning. \n.TONIGHT...East winds to 15 knots. Seas 9 to 12 feet. Wave\nDetail: North northwest 12 feet at 16 seconds and east 6 feet at\n8 seconds. Isolated showers. \n.FRIDAY...East winds to 15 knots. Seas 9 to 12 feet, subsiding to\n8 to 10 feet in the afternoon. Wave Detail: North northwest\n12 feet at 15 seconds and east 6 feet at 8 seconds. Scattered\nshowers, mainly in the morning. \n.FRIDAY NIGHT...East winds 15 to 20 knots. Seas 8 to 10 feet.\nWave Detail: North northwest 8 feet at 14 seconds and east 6 feet\nat 8 seconds. Isolated showers in the evening, then scattered\nshowers after midnight. \n.SATURDAY...East winds to 20 knots. Seas 8 to 10 feet. Wave\nDetail: East 7 feet at 8 seconds and north northwest 7 feet at\n13 seconds. Scattered showers, mainly in the morning. \n.SATURDAY NIGHT...East winds 20 to 25 knots. Seas 9 to 10 feet.\nWave Detail: East 8 feet at 8 seconds and north 7 feet at\n12 seconds. Scattered showers. \n.SUNDAY...East winds 20 to 25 knots. Seas 8 to 10 feet. Wave\nDetail: East 8 feet at 9 seconds and north 6 feet at 11 seconds.\nScattered showers. \n.MONDAY...East northeast winds to 20 knots. Seas 7 to 9 feet.\nWave Detail: East 7 feet at 8 seconds and north 5 feet at\n11 seconds. Scattered showers in the morning. Isolated showers\nthrough the night, then scattered showers after midnight.",
   "forecast_text_111": "PHZ111-180215-\nKauai Windward Waters-\n337 AM HST Thu Dec 17 2026\n\n...SMALL CRAFT ADVISORY IN EFFECT THROUGH EARLY FRIDAY MORNING...\n\n.TODAY...East winds 15 to 20 knots. Seas 10 to 12 feet. Wave\nDetail: North northwest 8 feet at 14 seconds and east 7 feet at\n8 seconds. Isolated showers this morning. \n.TONIGHT...East winds 15 to 20 knots. Seas 10 to 11 feet,\nbuilding to 12 feet after midnight. Wave Detail: North northwest\n12 feet at 17 seconds and east southeast 7 feet at 8 seconds.\nIsolated showers. \n.FRIDAY...East winds to 15 knots. Seas 11 to 12 feet. Wave\nDetail: North northwest 12 feet at 15 seconds and east southeast\n7 feet at 8 seconds. Scattered showers, mainly in the morning. \n.FRIDAY NIGHT...East winds 15 to 20 knots. Seas 9 to 11 feet.\nWave Detail: North northwest 8 feet at 14 seconds and east 7 feet\nat 8 seconds. Isolated showers in the evening, then scattered\nshowers after midnight. \n.SATURDAY...East winds to 20 knots. Seas 9 to 10 feet. Wave\nDetail: East 7 feet at 8 seconds and north northwest 7 feet at\n13 seconds. Scattered showers, mainly in the morning. \n.SATURDAY NIGHT...East winds 20 to 25 knots. Seas 9 to 10 feet.\nWave Detail: East 8 feet at 8 seconds and north 6 feet at\n12 seconds. Scattered showers. \n.SUNDAY...East winds 20 to 25 knots. Seas 9 to 11 feet. Wave\nDetail: East southeast 9 feet at 9 seconds and north 6 feet at\n11 seconds. Scattered showers. \n.MONDAY...East northeast winds 15 to 20 knots. Seas 7 to 9 feet.\nWave Detail: East 8 feet at 8 seconds and north 5 feet at\n12 seconds. Scattered showers in the morning, then isolated\nshowers through the night. Scattered showers after midnight.",
   "model_wind_port_allen": {
-    "speed_mph": 13.8,
-    "speed_knots": 12.0,
-    "direction_deg": 110,
-    "direction_compass": "ESE",
+    "speed_mph": 10.4,
+    "speed_knots": 9.0,
+    "direction_deg": 80,
+    "direction_compass": "E",
     "source": "NWS gridded forecast (HFO/82,171)"
   },
   "model_wind_kikiaola": null,
   "metar_phbk": {
     "station": "PHBK",
-    "speed_knots": 8.0,
-    "speed_mph": 9.2,
-    "direction_deg": 120.0,
-    "direction_compass": "ESE",
+    "speed_knots": 7.0,
+    "speed_mph": 8.1,
+    "direction_deg": 150.0,
+    "direction_compass": "SSE",
     "gust_knots": null,
     "gust_mph": null,
-    "raw_metar": "METAR PHBK 171751Z AUTO 12008KT 10SM SCT043 OVC050 23/16 A3012 RMK AO2 SLP202 T02280161 10228 20211 53013",
-    "obs_time_utc": 1797529860,
+    "raw_metar": "METAR PHBK 172151Z AUTO 15007KT 10SM OVC033 23/18 A3012 RMK AO2 SLP202 T02330183",
+    "obs_time_utc": 1797544260,
     "source": "METAR ASOS PHBK"
   },
   "model_wind_napali_exposed": {
-    "speed_mph": 15.0,
-    "speed_knots": 13.0,
-    "direction_deg": 90,
+    "speed_mph": 12.7,
+    "speed_knots": 11.0,
+    "direction_deg": 80,
     "direction_compass": "E",
     "source": "NWS gridded forecast (HFO/75,187)"
   },
